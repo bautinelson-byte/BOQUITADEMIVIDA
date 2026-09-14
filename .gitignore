@@ -1,0 +1,16 @@
+# Secretos / credenciales -- NUNCA subir esto a GitHub
+.env
+client_secret.json
+credentials.json
+token.json
+
+# Videos descargados temporalmente
+descargas/
+*.mp4
+*.mov
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
